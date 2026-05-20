@@ -1,0 +1,31 @@
+{
+    "grippe": {
+        "symptômes_typiques": [
+            "fièvre",
+            "toux",
+            "fatigue intense",
+            "courbatures"
+        ],
+        "gravité_potentielle": "modérée",
+        "orientation": "médecin généraliste"
+    },
+    "covid": {
+        "symptômes_typiques": [
+            "fièvre",
+            "toux",
+            "perte de goût",
+            "difficultés respiratoires"
+        ],
+        "gravité_potentielle": "variable",
+        "orientation": "test PCR, isolement, consultation si difficultés respiratoires"
+    },
+    "migraine": {
+        "symptômes_typiques": [
+            "céphalée unilatérale",
+            "nausées",
+            "photophobie"
+        ],
+        "gravité_potentielle": "faible à modérée",
+        "orientation": "repos dans le noir, antalgiques usuels, consultation si inhabituel"
+    }
+}
